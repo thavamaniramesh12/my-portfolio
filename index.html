@@ -1,480 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Thavamani | Developer Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="R. Thavamani — Full Stack Developer and Python Developer portfolio.">
+  <meta name="theme-color" content="#09090d">
+  <title>R. Thavamani | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
-
 <body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">THAVA<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
+        <li><a href="#journey">Journey</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- NAVBAR -->
-
-    <header>
-
-        <nav class="navbar">
-
-            <h2 class="logo">Thava<span>.</span></h2>
-
-            <ul class="nav-links">
-
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-
-            </ul>
-
-        </nav>
-
-    </header>
-
-
-    <!-- HOME SECTION -->
-
-    <section id="home">
-
-        <div class="home-content">
-
-            <div class="home-text">
-
-                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
-                <h1>Hi, I'm <span>Thavamani</span></h1>
-
-                <h2>I'm a <span class="typing"></span></h2>
-
-                <p class="description">
-
-                    BCA Graduate passionate about building modern
-                    websites and developing smart applications.
-
-                    I love turning ideas into real-world digital solutions.
-
-                </p>
-
-                <div class="home-buttons">
-
-    <a href="#projects" class="btn primary-btn">
-        Explore Projects
-    </a>
-
-    <a href="#contact" class="btn secondary-btn">
-        Contact Me
-    </a>
-
-    <a href="resume/Thavamani_Resume.pdf" class="btn secondary-btn" download>
-        <i class="fa-solid fa-download"></i>
-        Download Resume
-    </a>
-
-</div>
-
-                </div>
-
-                <div class="social-links">
-
-                    <a href="https://linkedin.com/in/thavamani-ramesh-2486b7414" target="_blank">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
-
-                    <a href="#" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-
-                    <a href="mailto:thavamanikumar18@gmail.com">
-                        <i class="fa-solid fa-envelope"></i>
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <div class="home-image">
-
-           <div class="image-box">
-           <img src="thavamani.jpeg" alt="Thavamani Profile">
-             </div>
-
-           <div class="floating-card">
-         <i class="fa-solid fa-code"></i>
-        Developer
-    </div>
-
-</div>
-
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="pulse-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <p class="intro-line">Hello, I'm</p>
+        <h1>R. <span>Thavamani</span></h1>
+        <h2 class="role-line">I'm a <span class="typing"></span><span class="cursor">|</span></h2>
+        <p class="hero-description">A BCA graduate who enjoys building useful web applications, working with data, and turning ideas into clean digital experiences.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore my work <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="resume/Thavamani_Resume.pdf" class="btn btn-outline" download>Download CV <i class="fa-solid fa-download"></i></a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/thavamaniramesh12" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/thavamani-ramesh-2486b7414" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:thavamanikumar18@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="photo-frame"><img src="assets/thavamani.png" alt="Portrait of R. Thavamani"></div>
+        <div class="floating-chip chip-top"><i class="fa-solid fa-code"></i> Developer</div>
+        <div class="floating-chip chip-bottom"><span class="chip-dot"></span> Python · Web · SQL</div>
+        <div class="visual-caption">BUILD <b>•</b> LEARN <b>•</b> CREATE</div>
+      </div>
     </section>
 
-
-    <!-- ABOUT SECTION -->
-
-    <section id="about">
-
-        <div class="section-heading">
-
-            <p>GET TO KNOW ME</p>
-
-            <h2>About <span>Me</span></h2>
-
+    <section id="about" class="section container">
+      <div class="section-heading reveal"><p class="section-kicker">01 / GET TO KNOW ME</p><h2>A little about <span>me.</span></h2></div>
+      <div class="about-grid">
+        <article class="glass-card about-main reveal">
+          <span class="card-index">WHO I AM</span>
+          <h3>Curious by nature.<br><span>Developer by passion.</span></h3>
+          <p>I'm an entry-level Full Stack Developer and Python Developer with hands-on experience building a Python code review application, working with MySQL databases, and creating a JavaScript e-commerce website.</p>
+          <p>I enjoy debugging, problem-solving, and learning how applications work from frontend to backend. I'm currently completing Python Full Stack Development training and looking for an opportunity to grow as a developer.</p>
+        </article>
+        <div class="about-side">
+          <article class="glass-card mini-card reveal"><div class="mini-icon"><i class="fa-solid fa-graduation-cap"></i></div><div><span>EDUCATION</span><h3>BCA · 2026</h3><p>J.J. College of Arts and Science</p></div></article>
+          <article class="glass-card mini-card reveal"><div class="mini-icon"><i class="fa-solid fa-laptop-code"></i></div><div><span>CAREER FOCUS</span><h3>Developer</h3><p>Full Stack · Python · Web</p></div></article>
+          <article class="glass-card mini-card reveal"><div class="mini-icon"><i class="fa-solid fa-location-dot"></i></div><div><span>BASED IN</span><h3>Tamil Nadu, India</h3><p>Open to suitable opportunities</p></div></article>
         </div>
-
-        <div class="about-container">
-
-            <div class="about-card">
-
-                <h3>Who Am I?</h3>
-
-                <p>
-
-                    I am a BCA graduate and an enthusiastic developer
-                    interested in Full Stack Development.
-
-                    I have knowledge of Python, HTML, CSS, JavaScript,
-                    React, Django, Flask and MySQL.
-
-                    I enjoy developing web applications, solving
-                    problems and continuously improving my technical skills.
-
-                    My goal is to start my career as a developer
-                    and contribute to innovative projects.
-
-                </p>
-
-            </div>
-
-            <div class="about-details">
-
-                <div class="detail-card">
-
-                    <i class="fa-solid fa-graduation-cap"></i>
-
-                    <h3>BCA Graduate</h3>
-
-                    <p>2026</p>
-
-                </div>
-
-                <div class="detail-card">
-
-                    <i class="fa-solid fa-laptop-code"></i>
-
-                    <h3>Developer</h3>
-
-                    <p>Fresher</p>
-
-                </div>
-
-            </div>
-
-        </div>
-
+      </div>
     </section>
 
-
-    <!-- SKILLS SECTION -->
-
-    <section id="skills">
-
-        <div class="section-heading">
-
-            <p>WHAT I KNOW</p>
-
-            <h2>Technical <span>Skills</span></h2>
-
-        </div>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-
-                <i class="fa-brands fa-html5"></i>
-
-                <h3>Frontend</h3>
-
-                <p>HTML5</p>
-                <p>CSS3</p>
-                <p>JavaScript</p>
-                <p>React</p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <i class="fa-brands fa-python"></i>
-
-                <h3>Backend</h3>
-
-                <p>Python</p>
-                <p>Django</p>
-                <p>Flask</p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <i class="fa-solid fa-database"></i>
-
-                <h3>Database</h3>
-
-                <p>MySQL</p>
-                <p>SQL</p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <i class="fa-solid fa-code"></i>
-
-                <h3>Other Skills</h3>
-
-                <p>REST API</p>
-                <p>Responsive Design</p>
-                <p>Git & GitHub</p>
-
-            </div>
-
-        </div>
-
+    <section id="skills" class="section container">
+      <div class="section-heading reveal"><p class="section-kicker">02 / MY TOOLKIT</p><h2>Skills & <span>technologies.</span></h2><p class="section-subtitle">Technologies and concepts used in my learning and projects.</p></div>
+      <div class="skills-grid">
+        <article class="glass-card skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-code"></i></div><h3>Programming</h3><div class="pills"><span>Python</span><span>JavaScript</span><span>Data Structures</span><span>Algorithms</span><span>OOP Concepts</span></div></article>
+        <article class="glass-card skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-window-maximize"></i></div><h3>Web Development</h3><div class="pills"><span>HTML5</span><span>CSS3</span><span>Responsive Design</span><span>Frontend</span><span>Backend</span></div></article>
+        <article class="glass-card skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-database"></i></div><h3>Database</h3><div class="pills"><span>SQL</span><span>MySQL</span><span>RDBMS</span><span>CRUD</span><span>JOINs</span><span>GROUP BY</span></div></article>
+        <article class="glass-card skill-card reveal"><div class="skill-icon"><i class="fa-brands fa-github"></i></div><h3>Tools & Core Skills</h3><div class="pills"><span>Git</span><span>GitHub</span><span>Debugging</span><span>Code Review</span><span>Problem Solving</span><span>SDLC</span></div></article>
+      </div>
     </section>
 
-
-    <!-- PROJECTS SECTION -->
-
-    <section id="projects">
-
-        <div class="section-heading">
-
-            <p>MY RECENT WORK</p>
-
-            <h2>Featured <span>Projects</span></h2>
-
-        </div>
-
-        <div class="projects-container">
-
-
-            <!-- PROJECT 1 -->
-
-            <div class="project-card">
-
-                <div class="project-icon">
-
-                    <i class="fa-solid fa-bag-shopping"></i>
-
-                </div>
-
-                <span class="project-number">01 / FRONTEND</span>
-
-                <h3>Trendora - Fashion E-commerce Website</h3>
-
-                <p>
-
-                    A modern fashion e-commerce website where users
-                    can explore trending products, browse collections
-                    and discover stylish outfits through an attractive
-                    and responsive interface.
-
-                </p>
-
-                <div class="tech-stack">
-
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-
-                </div>
-
-            </div>
-
-
-            <!-- PROJECT 2 -->
-
-            <div class="project-card">
-
-                <div class="project-icon">
-
-                    <i class="fa-solid fa-bug"></i>
-
-                </div>
-
-                <span class="project-number">02 / PYTHON</span>
-
-                <h3>Smart Code Review & Bug Detection Platform</h3>
-
-                <p>
-
-                    A Python-based platform designed to analyze
-                    source code, identify potential coding errors
-                    and support developers in improving code quality.
-
-                </p>
-
-                <div class="tech-stack">
-
-                    <span>Python</span>
-                    <span>Django</span>
-
-                </div>
-
-            </div>
-
-
-            <!-- PROJECT 3 -->
-
-            <div class="project-card">
-
-                <div class="project-icon">
-
-                    <i class="fa-solid fa-hospital"></i>
-
-                </div>
-
-                <span class="project-number">03 / DATABASE</span>
-
-                <h3>Hospital Patient Data Analysis</h3>
-
-                <p>
-
-                    A database project focused on managing hospital
-                    patient records, retrieving information and
-                    analyzing patient data using SQL queries.
-
-                </p>
-
-                <div class="tech-stack">
-
-                    <span>SQL</span>
-                    <span>MySQL</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <section id="projects" class="section container">
+      <div class="section-heading reveal"><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects I've <span>built.</span></h2><p class="section-subtitle">A few practical projects from my development journey.</p></div>
+      <div class="projects-grid">
+        <article class="project-card reveal"><div class="project-top"><span class="project-number">01</span><span class="project-type">PYTHON APPLICATION</span></div><div class="project-art art-code"><i class="fa-solid fa-code"></i><i class="fa-solid fa-bug bug-icon"></i></div><h3>Smart Code Review & Bug Detection Platform</h3><p>Developed a Python application with frontend and backend components to inspect submitted source code, detect common coding issues, and present structured analysis results for debugging and code quality review.</p><div class="pills"><span>Python</span><span>Frontend</span><span>Backend</span></div></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-number">02</span><span class="project-type">DATABASE PROJECT</span></div><div class="project-art art-data"><i class="fa-solid fa-database"></i><span class="data-bars"><i></i><i></i><i></i><i></i></span></div><h3>Hospital Patient Data Analysis</h3><p>Designed relational database tables for hospital patient information and wrote SQL queries using JOINs, GROUP BY, and aggregate functions to retrieve and summarize records.</p><div class="pills"><span>SQL</span><span>MySQL</span><span>CRUD</span></div></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-number">03</span><span class="project-type">FRONTEND WEBSITE</span></div><div class="project-art art-shop"><i class="fa-solid fa-bag-shopping"></i><span class="shop-spark">✦</span></div><h3>Trendora – Fashion E-commerce Website</h3><p>Created a responsive fashion e-commerce frontend with a clear product layout, user-friendly styling, and JavaScript interactivity to improve the browsing experience.</p><div class="pills"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+      </div>
     </section>
 
-
-    <!-- EDUCATION SECTION -->
-
-    <section id="education">
-
-        <div class="section-heading">
-
-            <p>MY ACADEMIC JOURNEY</p>
-
-            <h2>My <span>Education</span></h2>
-
-        </div>
-
-        <div class="timeline">
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <span>2023 - 2026</span>
-
-                    <h3>Bachelor of Computer Applications</h3>
-
-                    <p>JJ College of Arts and Science, Pudukkottai</p>
-
-                    <p>Graduated in 2026</p>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <section id="journey" class="section container">
+      <div class="section-heading reveal"><p class="section-kicker">04 / MY JOURNEY</p><h2>Education & <span>experience.</span></h2></div>
+      <div class="journey-grid">
+        <div class="glass-card journey-card reveal"><h3><i class="fa-solid fa-briefcase"></i> Internship</h3><div class="timeline-item"><span class="timeline-date">DECEMBER 2025</span><h4>Python with AI Intern</h4><p class="timeline-place">Techmind Infotech</p><p>Gained practical exposure to Python programming and AI-related technologies, with practice in data handling, logical problem-solving, and structured coding.</p></div></div>
+        <div class="glass-card journey-card reveal"><h3><i class="fa-solid fa-graduation-cap"></i> Education & Training</h3><div class="timeline-item"><span class="timeline-date">2023 — 2026</span><h4>Bachelor of Computer Applications</h4><p class="timeline-place">J.J. College of Arts and Science, Pudukkottai</p></div><div class="timeline-item"><span class="timeline-date">TRAINING</span><h4>Python Full Stack Development</h4><p class="timeline-place">Besant Technologies, Chennai</p></div><div class="timeline-item"><span class="timeline-date">CERTIFICATIONS</span><h4>NASSCOM – Gold Grade</h4><p class="timeline-place">Python with AI – Techmind Infotech</p></div></div>
+      </div>
     </section>
 
-
-    <!-- CONTACT SECTION -->
-
-    <section id="contact">
-
-        <div class="section-heading">
-
-            <p>LET'S CONNECT</p>
-
-            <h2>Contact <span>Me</span></h2>
-
+    <section id="contact" class="section container">
+      <div class="contact-panel reveal">
+        <div><p class="section-kicker">05 / LET'S CONNECT</p><h2>Have an opportunity?<br><span>Let's talk.</span></h2><p class="contact-copy">I'm looking for an opportunity to begin my professional journey, contribute to a team, and keep learning.</p><a class="btn btn-primary" href="mailto:thavamanikumar18@gmail.com">Say hello <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+        <div class="contact-details">
+          <a href="mailto:thavamanikumar18@gmail.com"><i class="fa-regular fa-envelope"></i><span><small>EMAIL</small>thavamanikumar18@gmail.com</span></a>
+          <a href="tel:+917094862559"><i class="fa-solid fa-phone"></i><span><small>PHONE</small>+91 70948 62559</span></a>
+          <a href="https://linkedin.com/in/thavamani-ramesh-2486b7414" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><span><small>LINKEDIN</small>Connect with me</span></a>
+          <a href="https://github.com/thavamaniramesh12" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><span><small>GITHUB</small>View my repositories</span></a>
         </div>
-
-        <div class="contact-container">
-
-            <div class="contact-info">
-
-                <h3>Let's work together!</h3>
-
-                <p>
-                    I am looking forward to starting my professional
-                    journey and exploring new opportunities.
-                </p>
-
-                <div class="contact-item">
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                    <span>thavamanikumar18@gmail.com</span>
-
-                </div>
-
-                <div class="contact-item">
-
-                    <i class="fa-solid fa-location-dot"></i>
-
-                    <span>chennai,Tamil Nadu, India</span>
-
-                </div>
-
-                <div class="contact-item">
-
-                    <i class="fa-brands fa-linkedin"></i>
-
-                    <span>LinkedIn Profile</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
+      </div>
     </section>
-
-
-    <!-- FOOTER -->
-
-    <footer>
-
-        <h3>Thava<span>.</span></h3>
-
-        <p>Designed & Developed by Thavamani</p>
-
-        <p>© 2026 All Rights Reserved.</p>
-
-    </footer>
-
-
-    <script src="script.js"></script>
-
+  </main>
+  <footer><div class="container footer-inner"><a class="logo" href="#home">THAVA<span>.</span></a><p>Designed & built by R. Thavamani · © 2026</p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
 </body>
-
 </html>
